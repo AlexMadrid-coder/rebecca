@@ -1,0 +1,57 @@
+# xml shit
+*.xml
+# .env
+.env
+# virtual env
+.venv/
+venv/
+# python cache
+__pycache__/
+*.py[cod]
+# mypy cache
+.mypy_cache/
+# pytest cache
+.pytest_cache/
+# coverage reports
+htmlcov/
+.coverage
+.coverage.*
+# IDE files
+.vscode/
+.idea/
+# dist and build files
+dist/
+build/
+*.egg-info/
+# logs
+logs/
+*.log
+# assets
+assets/
+# database
+*.sqlite3
+# celery beat schedule file
+celerybeat-schedule
+# compiled files
+*.pyc
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+# Sphinx documentation build
+docs/_build/
+.env.local
+.env.*.local
+# macOS files
+.DS_Store
+# Windows thumbnail cache files
+Thumbs.db
+# node modules
+node_modules/
+# yarn integrity file
+.yarn-integrity
+# parcel-bundler cache
+.cache/
+# next.js build output
+.next/
+out/
+# nuxt.js build output
+.nuxt/
