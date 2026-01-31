@@ -30,6 +30,7 @@ logs/
 assets/
 # database
 *.sqlite3
+db.sqlite3
 # celery beat schedule file
 celerybeat-schedule
 # compiled files
